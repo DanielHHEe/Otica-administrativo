@@ -1,11 +1,24 @@
 import { Stack } from "expo-router";
 import { BotaoVoltar } from "../botaoVoltar";
+import { cores } from "../tema";
 
 export default function RootLayout() {
   return (
-    <Stack>
+    <Stack
+      screenOptions={{
+        headerShadowVisible: false,
+        headerStyle: { backgroundColor: cores.superficie },
+        headerTitleStyle: {
+          fontWeight: "600",
+          fontSize: 17,
+          color: cores.texto,
+        },
+        contentStyle: { backgroundColor: cores.fundo },
+      }}
+    >
       <Stack.Screen name="index" options={{ headerShown: false }} />
       <Stack.Screen name="dashboard" options={{ headerShown: false }} />
+
       <Stack.Screen
         name="produtos"
         options={{
