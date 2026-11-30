@@ -1,7 +1,7 @@
 import { Ionicons } from "@expo/vector-icons";
 import { Href, useRouter } from "expo-router";
 import { TouchableOpacity } from "react-native";
-import { cores } from "../tema";
+import { cores } from "./tema";
 
 type Props = {
   destino: Href;

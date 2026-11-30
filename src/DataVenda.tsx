@@ -3,8 +3,18 @@ import { useState } from "react";
 import { StyleSheet, Text, TouchableOpacity, View } from "react-native";
 
 const MESES = [
-  "Janeiro", "Fevereiro", "Março", "Abril", "Maio", "Junho",
-  "Julho", "Agosto", "Setembro", "Outubro", "Novembro", "Dezembro",
+  "Janeiro",
+  "Fevereiro",
+  "Março",
+  "Abril",
+  "Maio",
+  "Junho",
+  "Julho",
+  "Agosto",
+  "Setembro",
+  "Outubro",
+  "Novembro",
+  "Dezembro",
 ];
 
 const DIAS_SEMANA = ["D", "S", "T", "Q", "Q", "S", "S"];
@@ -29,7 +39,11 @@ export function DataVenda({ value, onChange }: Props) {
   );
 
   const hoje = new Date();
-  const hojeInicio = new Date(hoje.getFullYear(), hoje.getMonth(), hoje.getDate());
+  const hojeInicio = new Date(
+    hoje.getFullYear(),
+    hoje.getMonth(),
+    hoje.getDate(),
+  );
 
   const ano = mesExibido.getFullYear();
   const mes = mesExibido.getMonth();
