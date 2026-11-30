@@ -1,6 +1,7 @@
 import { Ionicons } from "@expo/vector-icons";
 import { Href, useRouter } from "expo-router";
 import { TouchableOpacity } from "react-native";
+import { cores } from "../tema";
 
 type Props = {
   destino: Href;
@@ -27,7 +28,7 @@ export function BotaoVoltar({ destino }: Props) {
         width: 38,
         height: 38,
         borderRadius: 19,
-        backgroundColor: "#F3F4F6",
+        backgroundColor: cores.fundo,
         alignItems: "center",
         justifyContent: "center",
         marginLeft: 8,

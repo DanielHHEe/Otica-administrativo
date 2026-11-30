@@ -15,6 +15,7 @@ import {
 } from "react-native";
 import Svg, { Circle, Line, Polyline, Text as SvgText } from "react-native-svg";
 import { supabase } from "../supabase";
+import { cores } from "../tema";
 
 type ProdutoMaisVendido = {
   produto_id: string;
@@ -787,7 +788,7 @@ export default function HistoricoVendas() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: "#F8FAFC",
+    backgroundColor: cores.fundo,
   },
 
   centralizado: {

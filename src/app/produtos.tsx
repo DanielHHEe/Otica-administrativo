@@ -11,6 +11,7 @@ import {
   View,
 } from "react-native";
 import { supabase } from "../supabase";
+import { cores } from "../tema";
 
 type Produto = {
   id: string;
@@ -252,7 +253,7 @@ export default function Produtos() {
       />
 
       {carregando ? (
-        <ActivityIndicator size="large" color="#111827" />
+        <ActivityIndicator size="large" color={cores.primaria} />
       ) : (
         <FlatList
           data={produtos.filter((produto) =>
@@ -275,7 +276,7 @@ export default function Produtos() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: "#f3f4f6",
+    backgroundColor: cores.fundo,
     padding: 20,
     paddingTop: 55,
   },
@@ -293,7 +294,7 @@ const styles = StyleSheet.create({
     marginTop: 6,
   },
   botao: {
-    backgroundColor: "#111827",
+    backgroundColor: cores.primaria,
     padding: 14,
     borderRadius: 10,
     alignItems: "center",

@@ -10,6 +10,7 @@ import {
   View,
 } from "react-native";
 import { supabase } from "../supabase";
+import { cores } from "../tema";
 
 export default function Dashboard() {
   const router = useRouter();
@@ -175,7 +176,7 @@ export default function Dashboard() {
         <View>
           <Text style={styles.brand}>Vision</Text>
           <Text style={styles.subtitle}>
-            Painel administrativo da usa ótica!
+            Painel administrativo da sua ótica
           </Text>
         </View>
 
@@ -295,7 +296,7 @@ export default function Dashboard() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: "#f3f4f6",
+    backgroundColor: cores.fundo,
     padding: 20,
   },
   loading: {

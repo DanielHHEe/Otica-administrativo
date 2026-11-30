@@ -13,6 +13,7 @@ import {
   View,
 } from "react-native";
 import { supabase } from "../supabase";
+import { cores } from "../tema";
 
 type Produto = {
   id: string;
@@ -252,7 +253,7 @@ export default function EditarProduto() {
   if (carregando) {
     return (
       <View style={styles.carregando}>
-        <ActivityIndicator size="large" color="#111827" />
+        <ActivityIndicator size="large" color={cores.primaria} />
         <Text style={styles.textoCarregando}>Carregando produto...</Text>
       </View>
     );
@@ -366,7 +367,7 @@ export default function EditarProduto() {
             activeOpacity={0.7}
           >
             {salvando ? (
-              <ActivityIndicator color="#FFFFFF" />
+              <ActivityIndicator color={cores.primaria} />
             ) : (
               <Text style={styles.botaoTexto}>Salvar alterações</Text>
             )}
@@ -380,7 +381,7 @@ export default function EditarProduto() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: "#F9FAFB",
+    backgroundColor: cores.fundo,
   },
   conteudo: {
     padding: 20,
@@ -435,7 +436,7 @@ const styles = StyleSheet.create({
     color: "#111827",
   },
   botao: {
-    backgroundColor: "#111827",
+    backgroundColor: cores.primaria,
     padding: 15,
     borderRadius: 10,
     alignItems: "center",

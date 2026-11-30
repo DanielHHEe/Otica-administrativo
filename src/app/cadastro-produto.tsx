@@ -13,6 +13,7 @@ import {
   View,
 } from "react-native";
 import { supabase } from "../supabase";
+import { cores } from "../tema";
 
 export default function CadastroProduto() {
   const router = useRouter();
@@ -163,7 +164,7 @@ export default function CadastroProduto() {
             activeOpacity={0.7}
           >
             {salvando ? (
-              <ActivityIndicator color="#FFFFFF" />
+              <ActivityIndicator color={cores.primaria} />
             ) : (
               <Text style={styles.botaoTexto}>Cadastrar produto</Text>
             )}
@@ -177,7 +178,7 @@ export default function CadastroProduto() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: "#F9FAFB",
+    backgroundColor: cores.fundo,
   },
   conteudo: {
     padding: 20,
@@ -220,7 +221,7 @@ const styles = StyleSheet.create({
     color: "#111827",
   },
   botao: {
-    backgroundColor: "#111827",
+    backgroundColor: cores.primaria,
     padding: 15,
     borderRadius: 10,
     alignItems: "center",

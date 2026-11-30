@@ -8,6 +8,7 @@ import {
   TouchableOpacity,
   View,
 } from "react-native";
+import { cores, NOME_APP } from "../tema";
 
 import { supabase } from "../supabase";
 
@@ -68,7 +69,7 @@ export default function Login() {
   return (
     <View style={styles.container}>
       <View style={styles.card}>
-        <Text style={styles.title}>ÓTICA</Text>
+        <Text style={styles.title}>{NOME_APP}</Text>
 
         <Text style={styles.subtitle}>Painel Administrativo</Text>
 
@@ -108,7 +109,7 @@ export default function Login() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: "#f2f2f2",
+    backgroundColor: cores.fundo,
     justifyContent: "center",
     padding: 20,
   },
@@ -141,7 +142,7 @@ const styles = StyleSheet.create({
   },
 
   button: {
-    backgroundColor: "#111",
+    backgroundColor: cores.primaria,
     padding: 15,
     borderRadius: 8,
     alignItems: "center",
